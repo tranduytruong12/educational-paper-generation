@@ -1,0 +1,34 @@
+---
+research_educational_content:
+  description: 'Research {topic} for educational purposes. Focus on finding 3-4 key
+    sources with essential information: definitions, core concepts, practical applications,
+    and current trends. Keep research concise and targeted to avoid information overload.'
+  expected_output: A focused research summary containing essential definitions, key
+    concepts, 2-3 practical examples, and current trends about {topic}. Maximum 800
+    words to ensure conciseness.
+  agent: research_specialist
+create_learning_paper:
+  description: 'Transform the research findings into a comprehensive learning paper
+    about {topic}. The paper should be structured as an educational resource with
+    clear sections: introduction, key concepts, detailed explanations, practical examples,
+    current applications, future trends, and conclusion. Make it suitable for learners
+    while maintaining academic rigor.'
+  expected_output: A comprehensive learning paper about {topic} in markdown format,
+    1500-2500 words, with academic structure including abstract, introduction, main
+    sections with subheadings, practical examples, and references. Formatted for educational
+    use.
+  agent: content_writer
+  context:
+  - research_educational_content
+review_and_finalize_learning_paper:
+  description: Review the learning paper about {topic} and enhance it with educational
+    elements. Add learning objectives at the beginning, ensure each section flows
+    logically, include key takeaways or summary boxes, add discussion questions or
+    reflection points, and verify that the content is appropriate for the learning
+    level. Polish the final version.
+  expected_output: A finalized, polished learning paper about {topic} in markdown
+    format with learning objectives, enhanced educational structure, key takeaways,
+    discussion questions, and proper formatting ready for educational use
+  agent: educational_content_reviewer
+  context:
+  - create_learning_paper

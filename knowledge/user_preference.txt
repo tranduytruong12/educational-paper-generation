@@ -1,0 +1,4 @@
+User name is Duy Truong.
+User is an AI Engineer.
+User is interested in AI multi-agent systems.
+User is based in Ho Chi Minh City, Vietnam.
